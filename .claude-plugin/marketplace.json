@@ -1,0 +1,23 @@
+{
+  "name": "ark-wiki-mcp",
+  "owner": {
+    "name": "Chelsey Klein"
+  },
+  "description": "MCP server for querying ARK: Survival Ascended/Evolved creature, taming, and crafting data",
+  "version": "1.0.0",
+  "plugins": [
+    {
+      "name": "ark-wiki-mcp",
+      "source": {
+        "source": "github",
+        "repo": "chelseyklein/ark-wiki-mcp"
+      },
+      "description": "Query creature info, taming data, and crafting recipes from the ARK community wiki",
+      "author": {
+        "name": "Chelsey Klein"
+      },
+      "license": "MIT",
+      "repository": "https://github.com/chelseyklein/ark-wiki-mcp"
+    }
+  ]
+}

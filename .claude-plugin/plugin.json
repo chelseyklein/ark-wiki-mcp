@@ -1,0 +1,15 @@
+{
+  "name": "ark-wiki-mcp",
+  "version": "1.0.0",
+  "description": "Query ARK: Survival Ascended/Evolved creature, taming, and crafting data from the ARK community wiki (ark.wiki.gg)",
+  "author": {
+    "name": "Chelsey Klein"
+  },
+  "license": "MIT",
+  "mcpServers": {
+    "ark-wiki": {
+      "command": "python",
+      "args": ["${CLAUDE_PLUGIN_ROOT}/run.py"]
+    }
+  }
+}
